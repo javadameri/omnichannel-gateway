@@ -1,0 +1,9 @@
+# Runtime dependencies. The core itself uses only the Python standard library.
+# NOT yet hash-locked. On the first networked build: pip-compile --generate-hashes ... (ADR-009).
+uvicorn>=0.30,<1
+
+# Dependencies of Telethon (installed separately from requirements-telegram.txt, see Dockerfile).
+pyaes
+rsa
+# Needed when GATEWAY_TELEGRAM_PROXY is set (Telethon docs, Python >= 3.6). Harmless otherwise.
+python-socks[asyncio]

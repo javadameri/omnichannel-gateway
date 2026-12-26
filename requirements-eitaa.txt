@@ -1,0 +1,6 @@
+# Eitaa adapter (optional: build with  WITH_EITAA=1). fnceitaa is UNOFFICIAL and reverse-engineered.
+# Pinned to the exact commit the adapter was written against (fe5555b0..., v0.2.1, MIT). A GitHub archive of a
+# commit is content-addressed, so no git is needed in the image. The archive itself is NOT hash-pinned yet:
+# after the first build run `sha256sum` on it and add --hash (and hash its dependencies) via pip-compile.
+# Needs Python >= 3.10. Pulls in PyAV (`av`), requests, beautifulsoup4, cryptography, keyring.
+fnceitaa @ https://github.com/Mehrab-dev/Fnc-Eitaa/archive/fe5555b0a6ead5fe6d1154960b4d60956e7ae75f.tar.gz

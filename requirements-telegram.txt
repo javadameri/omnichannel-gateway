@@ -1,0 +1,7 @@
+# Telethon 1.46.0, hash-verified against the official PyPI file hashes (checked 2026-12-08).
+# Installed with --no-deps --require-hashes so a mirror cannot swap the package that handles
+# full-account sessions. Its dependencies (pyaes, rsa) are in requirements.txt and are NOT hash-pinned yet.
+# PyPI metadata says "Python >=3.5" but the code needs >=3.8; this project needs >=3.9.
+telethon==1.46.0 \
+    --hash=sha256:c56e55e4a1f95fde556fe13459a542fc758e8ba501c0bf76f2fc5d8409fa81cb \
+    --hash=sha256:8357f5719376a9c1ddf0999136a44594a5b21b453647f1e146c169483b6a67df
